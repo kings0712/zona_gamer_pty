@@ -1,0 +1,1 @@
+# zona_gamer_pty
